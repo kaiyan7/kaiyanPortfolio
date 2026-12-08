@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <link rel="stylesheet" href="css/myWebsite.css">
+        <title>
+            My Website
+        </title>
+        <meta charset="utf-8">
+        <style>
+            
+        </style>
+    </head>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const targets = document.querySelectorAll(".scroll-reveal");
+
+            const observer = new IntersectionObserver(
+                (entries, obs) => {
+                entries.forEach((entry) => {
+                    if (entry.isIntersecting) {
+                    entry.target.classList.add("is-visible");
+                    obs.unobserve(entry.target); 
+                    }
+                });
+                },
+                {
+                threshold: 0.15 
+                }
+            );
+
+            targets.forEach((el) => observer.observe(el));
+            });
+    </script>
+
+    <body>
+        <header>
+            <!-- Navigation -->
+        </header>
+
+        <main>
+            <div class="header-container">
+                <nav class="header">
+                    <span class="name">KaiYan</span>
+                    <nav class="bar">
+                        <a href="#about">About Me</a>
+                        <a href="#skills">Skills</a>
+                        <a href="#projects">Projects</a>
+                        <a href="#contact">Contact</a>
+                    </nav>
+                </nav>
+            </div>
+            
+
+            <section id="about">
+                <div class="container">
+                    <div class="box-line">
+                        <div class="profile reveal-item delay-1">
+                            <img src="Picture/profilepic.jpg" alt="My Profile Picture">
+                        </div>
+                        <div class="introduction">
+                            <h1 class="hey text-wipe">Hey World, I'm KaiYan!</h1>
+                            <p class="reveal-item delay-3">I'm a Computer Networking and Security student in Sunway University.</p>
+                            <a href="files/Teoh Kai Yan CV.pdf" download="TeohKaiYan_CV.pdf" class="cv-btn reveal-item delay-3">Download CV</a>
+                        </div>  
+                    </div> 
+                </div>
+            </section>
+
+            <section id="skills">
+                <h1 class="scroll-reveal">My Skills</h1>
+                <div class="skills-logo scroll-reveal reveal-delay-1">
+                    <div class="skill-item">
+                        <img src="Picture/Python.svg.webp" alt="Python">
+                        <span>Python</span>
+                    </div>
+                    <div class="skill-item">
+                        <img src="Picture/Java_logo1.png" alt="Java">
+                        <span>Java</span>
+                    </div>
+                    <div class="skill-item">
+                        <img src="Picture/oracle_apex.jpg" alt="Oracle Apex">
+                        <span>Oracle Apex</span>
+                    </div>
+                    <div class="skill-item">
+                        <img src="Picture/oracle-virtualbox_gtr3.png" alt="Oracle VirtualBox">
+                        <span>Oracle VirtualBox</span>
+                    </div>
+                    <div class="skill-item">
+                        <img src="Picture/Gnusim8085_Logo.svg.webp" alt="Gnusim8085">
+                        <span>Gnusim8085</span>
+                    </div>
+                </div>
+            </section>
+
+            <section id="projects">
+                <h1 class="scroll-reveal">My Projects</h1>
+                <div class="project-collection">
+                    <div class="project-pic scroll-reveal reveal-delay-1">
+                        <img src="Picture/socialmedia.png" alt="Social Media Planner">
+                        <p>We use python to develop a Social Media Content Planner. This program is used to manage users' social media 
+                            activities. It allows users to schedule a post date, update the post status, record engagement metrics, display 
+                            content calendar and generate performance report. I am responsible for developing the 'add new post' and 'update 
+                            post status' feature.</p>
+                    </div>
+                    <div class="project-pic scroll-reveal reveal-delay-2">
+                        <img src="Picture/smartEwasteRecycling.jpg" alt="Smart E-waste Recyling and Collection System Design">
+                        <p>This is a Smart E-waste Recyling and Collection System. A digital platform designed to improve residential 
+                            e-waste disposal by simplifying pickup bookings, optimizing driver routes, and providing real-time collection 
+                            tracking. As the System Modeller, I was responsible for designing and developing the Context Diagram, ER Diagram, 
+                            DFD and Architecture Diagram.</p>
+                    </div>
+                </div>
+                
+            </section>
+
+            <section id="contact">
+                <h1 class="scroll-reveal">Contact Me</h1>
+                <p class="scroll-reveal reveal-delay-1">Email: kaiyanteoh@gmail.com</p>
+                <p class="scroll-reveal reveal-delay-2">Phone: 011-58840248</p>
+                <div class="contact-logo scroll-reveal reveal-delay-3">
+                    <div class="contact-item"> 
+                        <a href="https://www.instagram.com/kai_yyan/" target="_blank" rel="noopener noreferrer">
+                            <img src="Picture/instagram-logo.png" alt="MyInstagram">
+                        </a>
+                        <a href="https://github.com/kaiyan7" target="_blank" rel="noopener noreferrer">
+                            <img src="Picture/github_logo.png" alt="MyGitHub">
+                        </a>
+                        
+                    </div>
+                        
+                </div>
+            </section>
+        </main>
+
+        <footer>
+        </footer>
+    </body>
+</html>
